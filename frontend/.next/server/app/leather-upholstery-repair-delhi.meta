@@ -1,0 +1,33 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/leather-upholstery-repair-delhi/layout,_N_T_/leather-upholstery-repair-delhi/page,_N_T_/leather-upholstery-repair-delhi"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/leather-upholstery-repair-delhi/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/5c8e2939dd3ae8c02054244d572aa1f4238e007d5fcd52d73405e6de432be893/$/leather-upholstery-repair-delhi",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/leather-upholstery-repair-delhi/page"
+    },
+    "isFallback": false
+  }
+}

@@ -1,0 +1,32 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2yl8ly7px_tns.js"
+3:"/_next/static/chunks/0gc8pbnq51507.js"
+4:I[2971,["$2","$3"],"default"]
+5:I[39756,["$2","$3"],"default"]
+6:"/_next/static/chunks/2ayxnq432bfcu.js"
+7:I[58298,["$2","$3","$6"],"default"]
+8:I[37457,["$2","$3"],"default"]
+9:I[96199,["$2","$3"],"default"]
+a:I[22016,["$2","$3"],""]
+11:I[97367,["$2","$3"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$2","$3"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$2","$3"],"$17"]
+19:I[27201,["$2","$3"],"IconMark"]
+:HL["/_next/static/chunks/02wj7lpb0ufyr.css","style"]
+c:X
+f:X
+f:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"container section","children":[["$","$L9",null,{"as":"h1","className":"section-title","children":"Page not found"}],["$","p",null,{"children":"The requested page does not exist."}],["$","a",null,{"className":"button","href":"/","children":"Return home"}]]}],null,["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$c"}}]]
+d:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/02wj7lpb0ufyr.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2yl8ly7px_tns.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0gc8pbnq51507.js","async":true}]],["$","html",null,{"lang":"en-IN","children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"Skip to main content"}],["$","$L4",null,{}],["$","main",null,{"id":"main-content","children":["$","$L5",null,{"parallelRouterKey":"children","error":"$7","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/2ayxnq432bfcu.js","async":true}]],"template":["$","$L8",null,{}],"notFound":[["$","div",null,{"className":"container section","children":[["$","$L9",null,{"as":"h1","className":"section-title","children":"Page not found"}],["$","p",null,{"children":"The requested page does not exist."}],["$","a",null,{"className":"button","href":"/","children":"Return home"}]]}],[]]}]}],["$","$L9",null,{"as":"footer","className":"footer","distance":8,"duration":0.45,"children":["$","div",null,{"className":"container","children":[["$","div",null,{"className":"footer-grid","children":[["$","div",null,{"children":[["$","$La",null,{"className":"brand","href":"/","children":"Alteration Master"}],["$","p",null,{"children":"Leather repair & restoration in Delhi"}]]}],["$","div",null,{"children":[["$","h2",null,{"className":"eyebrow","children":"Visit the workshop"}],["$","address",null,{"children":["4733 Hardhyan Singh Road, Reghar Pura",["$","br",null,{}],"Karol Bagh, Delhi 110005"]}],["$","a",null,{"className":"text-link","href":"https://www.google.com/maps/dir/?api=1&destination=Alteration%20Master%2C%204733%20Hardhyan%20Singh%20Road%2C%20Reghar%20Pura%2C%20Karol%20Bagh%2C%20Delhi%20110005","target":"_blank","rel":"noopener noreferrer","children":["Get directions ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}],["$","div",null,{"children":[["$","h2",null,{"className":"eyebrow","children":"Get in touch"}],[["$","a","+917827861761",{"href":"tel:+917827861761","children":"+91 7827861761"}],["$","a","+919873535173",{"href":"tel:+919873535173","children":"+91 9873535173"}]],["$","a",null,{"href":"https://wa.me/919873535173","target":"_blank","rel":"noopener noreferrer","children":["WhatsApp ",["$","span",null,{"aria-hidden":"true","children":"↗"}]]}]]}]]}],["$","div",null,{"className":"footer-bottom","children":["© ",2026," Alteration Master"]}]]}]}]]}]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Alteration Master"}],["$","meta","1",{"name":"description","content":"Leather repair, restoration and custom leather work at Alteration Master in Karol Bagh, Delhi."}],["$","meta","2",{"property":"og:title","content":"Alteration Master"}],["$","meta","3",{"property":"og:description","content":"Leather repair, restoration and custom leather work at Alteration Master in Karol Bagh, Delhi."}],["$","meta","4",{"property":"og:url","content":"https://www.alterationmaster.in"}],["$","meta","5",{"property":"og:site_name","content":"Alteration Master"}],["$","meta","6",{"property":"og:locale","content":"en_IN"}],["$","meta","7",{"property":"og:image","content":"https://www.alterationmaster.in/images/leather-jacket-and-bag-hero.webp"}],["$","meta","8",{"property":"og:image:alt","content":"Leather jacket and bag at Alteration Master in Delhi"}],["$","meta","9",{"property":"og:type","content":"website"}],["$","meta","10",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","11",{"name":"twitter:title","content":"Alteration Master"}],["$","meta","12",{"name":"twitter:description","content":"Leather repair, restoration and custom leather work at Alteration Master in Karol Bagh, Delhi."}],["$","meta","13",{"name":"twitter:image","content":"https://www.alterationmaster.in/images/leather-jacket-and-bag-hero.webp"}],["$","link","14",{"rel":"icon","href":"/favicon.ico"}],["$","$L19","15",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$c"}},"u":"$@1b","b":"2sQQ_OvSiavhB2zV-6-hf"}
+13:null
+c:300
+1b:true
+c:C
+e:"$undefined"
+b:"$undefined"
+1a:"$undefined"
+14:"$undefined"

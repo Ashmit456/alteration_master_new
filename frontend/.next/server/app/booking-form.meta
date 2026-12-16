@@ -1,0 +1,33 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/booking-form/layout,_N_T_/booking-form/page,_N_T_/booking-form"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/booking-form/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/552d5dfbea4245bb5e5e311e5678f35777dd19919065c0a0f21b77d6235893f0/$/booking-form",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/booking-form/page"
+    },
+    "isFallback": false
+  }
+}

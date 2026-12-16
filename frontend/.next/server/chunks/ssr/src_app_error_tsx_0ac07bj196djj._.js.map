@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/error.tsx"],"sourcesContent":["\"use client\";\r\n\r\nimport Reveal from \"@/components/Reveal\";\r\n\r\nexport default function ErrorPage({ reset }: { reset: () => void }) {\r\n  return (\r\n    <div className=\"container section\">\r\n      <Reveal as=\"h1\" className=\"section-title\">Unable to load this page</Reveal>\r\n      <p>Please try again.</p>\r\n      <button className=\"button\" onClick={reset}>Try again</button>\r\n    </div>\r\n  );\r\n}\r\n"],"names":["ErrorPage","reset","className","as","onClick"],"mappings":"iBAEA,EAAA,EAAA,CAAA,CAAA,sBAEe,SAASA,AAAU,OAAEC,CAAK,CAAyB,EAChE,MACE,CAAA,EAAA,EAAA,IAAA,EAAC,MAAA,CAAIC,UAAU,8BACb,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,OAAM,CAAA,CAACC,GAAG,KAAKD,UAAU,yBAAgB,6BAC1C,CAAA,EAAA,EAAA,GAAA,EAAC,IAAA,UAAE,sBACH,CAAA,EAAA,EAAA,GAAA,EAAC,SAAA,CAAOA,UAAU,SAASE,QAASH,WAAO,gBAGjD"}},
+    {"offset": {"line": 0, "column": 385}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

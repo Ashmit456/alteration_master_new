@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/ashmit/Desktop/alteration_master-main/frontend/src/app/error.tsx"],"sourcesContent":["\"use client\";\r\n\r\nimport Reveal from \"@/components/Reveal\";\r\n\r\nexport default function ErrorPage({ reset }: { reset: () => void }) {\r\n  return (\r\n    <div className=\"container section\">\r\n      <Reveal as=\"h1\" className=\"section-title\">Unable to load this page</Reveal>\r\n      <p>Please try again.</p>\r\n      <button className=\"button\" onClick={reset}>Try again</button>\r\n    </div>\r\n  );\r\n}\r\n"],"names":["ErrorPage","reset","className","as","onClick"],"mappings":";;;;;AAEA;AAFA;;;AAIe,SAASA,UAAU,EAAEC,KAAK,EAAyB;IAChE,qBACE,6LAAC;QAAIC,WAAU;;0BACb,6LAAC,0IAAM;gBAACC,IAAG;gBAAKD,WAAU;0BAAgB;;;;;;0BAC1C,6LAAC;0BAAE;;;;;;0BACH,6LAAC;gBAAOA,WAAU;gBAASE,SAASH;0BAAO;;;;;;;;;;;;AAGjD;KARwBD"}}]
+}

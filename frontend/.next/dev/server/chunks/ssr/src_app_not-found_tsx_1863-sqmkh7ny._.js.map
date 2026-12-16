@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/ashmit/Desktop/alteration_master-main/frontend/src/app/not-found.tsx"],"sourcesContent":["import Reveal from \"@/components/Reveal\";\r\n\r\nexport default function NotFound() {\r\n  return (\r\n    <div className=\"container section\">\r\n      <Reveal as=\"h1\" className=\"section-title\">Page not found</Reveal>\r\n      <p>The requested page does not exist.</p>\r\n      <a className=\"button\" href=\"/\">Return home</a>\r\n    </div>\r\n  );\r\n}\r\n"],"names":["NotFound","className","as","href"],"mappings":";;;;;AAAA;;;AAEe,SAASA;IACtB,qBACE,8OAAC;QAAIC,WAAU;;0BACb,8OAAC,uIAAM;gBAACC,IAAG;gBAAKD,WAAU;0BAAgB;;;;;;0BAC1C,8OAAC;0BAAE;;;;;;0BACH,8OAAC;gBAAEA,WAAU;gBAASE,MAAK;0BAAI;;;;;;;;;;;;AAGrC"}}]
+}

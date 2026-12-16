@@ -1,0 +1,3 @@
+module.exports=[23953,a=>{"use strict";var b=a.i(87924),c=a.i(349);a.s(["default",0,function({reset:a}){return(0,b.jsxs)("div",{className:"container section",children:[(0,b.jsx)(c.default,{as:"h1",className:"section-title",children:"Unable to load this page"}),(0,b.jsx)("p",{children:"Please try again."}),(0,b.jsx)("button",{className:"button",onClick:a,children:"Try again"})]})}])}];
+
+//# sourceMappingURL=src_app_error_tsx_0ac07bj196djj._.js.map

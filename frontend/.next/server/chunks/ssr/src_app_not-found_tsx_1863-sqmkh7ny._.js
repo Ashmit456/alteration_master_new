@@ -1,0 +1,3 @@
+module.exports=[3363,a=>{"use strict";var b=a.i(7997),c=a.i(76317);a.s(["default",0,function(){return(0,b.jsxs)("div",{className:"container section",children:[(0,b.jsx)(c.default,{as:"h1",className:"section-title",children:"Page not found"}),(0,b.jsx)("p",{children:"The requested page does not exist."}),(0,b.jsx)("a",{className:"button",href:"/",children:"Return home"})]})}])},17537,function(a){a.n(a.i(3363))}];
+
+//# sourceMappingURL=src_app_not-found_tsx_1863-sqmkh7ny._.js.map

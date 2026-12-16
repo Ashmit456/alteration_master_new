@@ -1,0 +1,17 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/about/page": "app/about/page.js",
+  "/booking-form/page": "app/booking-form/page.js",
+  "/contact/page": "app/contact/page.js",
+  "/custom-leather-jackets-delhi/page": "app/custom-leather-jackets-delhi/page.js",
+  "/leather-bag-repair-delhi/page": "app/leather-bag-repair-delhi/page.js",
+  "/leather-jacket-repair-delhi/page": "app/leather-jacket-repair-delhi/page.js",
+  "/leather-restoration-delhi/page": "app/leather-restoration-delhi/page.js",
+  "/leather-upholstery-repair-delhi/page": "app/leather-upholstery-repair-delhi/page.js",
+  "/page": "app/page.js",
+  "/resources/page": "app/resources/page.js",
+  "/robots.txt/route": "app/robots.txt/route.js",
+  "/services/page": "app/services/page.js",
+  "/sitemap.xml/route": "app/sitemap.xml/route.js"
+}
