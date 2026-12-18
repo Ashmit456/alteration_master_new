@@ -1,9 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 0, "column": 38}, "map": {"version":3,"sources":["../../../../src/app/not-found.tsx"],"sourcesContent":["import Reveal from \"@/components/Reveal\";\r\n\r\nexport default function NotFound() {\r\n  return (\r\n    <div className=\"container section\">\r\n      <Reveal as=\"h1\" className=\"section-title\">Page not found</Reveal>\r\n      <p>The requested page does not exist.</p>\r\n      <a className=\"button\" href=\"/\">Return home</a>\r\n    </div>\r\n  );\r\n}\r\n"],"names":["NotFound","className","as","href"],"mappings":"gBAAA,EAAA,EAAA,CAAA,CAAA,wBAEe,SAASA,EACtB,MACE,CAAA,EAAA,EAAA,IAAA,EAAC,MAAA,CAAIC,UAAU,8BACb,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,OAAM,CAAA,CAACC,GAAG,KAAKD,UAAU,yBAAgB,mBAC1C,CAAA,EAAA,EAAA,GAAA,EAAC,IAAA,UAAE,uCACH,CAAA,EAAA,EAAA,GAAA,EAAC,IAAA,CAAEA,UAAU,SAASE,KAAK,aAAI,kBAGrC"}},
-    {"offset": {"line": 0, "column": 379}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
-    {"offset": {"line": 0, "column": 386}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
-    {"offset": {"line": 0, "column": 413}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
-}

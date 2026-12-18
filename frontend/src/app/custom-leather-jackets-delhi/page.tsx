@@ -30,6 +30,11 @@ export default function CustomLeatherJacketsPage() {
           </div>
         </div>
       </Reveal>
+      <Reveal as="section" className="faq">
+        <h2>Custom jacket questions</h2>
+        <details><summary>What reference details should I bring?</summary><p>Bring a reference image or describe the intended cut, collar, cuffs, pockets and lining. Photos of an existing jacket can help explain the fit you want.</p></details>
+        <details><summary>Do you confirm measurements and cost before work?</summary><p>Yes. The design, measurements, leather and estimate are discussed before work is confirmed.</p></details>
+      </Reveal>
     </div>
   );
 }

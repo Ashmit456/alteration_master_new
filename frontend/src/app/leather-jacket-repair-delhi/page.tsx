@@ -29,6 +29,22 @@ export default function JacketRepairPage() {
         </div>
       </Reveal>
       <Reveal as="section" className="service-row">
+        <h2>Assessment and repair workflow</h2>
+        <div>
+          <ol className="detail-list">
+            <li>Share clear photos or bring the jacket to the workshop.</li>
+            <li>We inspect the leather, finish, seams, lining and hardware.</li>
+            <li>We discuss suitable options and an estimate before work begins.</li>
+          </ol>
+          <p>Leather condition and construction affect which repairs are suitable. A result may not be identical to the original finish, so we explain the likely outcome during assessment.</p>
+        </div>
+      </Reveal>
+      <Reveal as="section" className="faq">
+        <h2>Jacket repair questions</h2>
+        <details><summary>Can I send photos before visiting?</summary><p>Yes. Send a full jacket photo and close-ups of each tear, zip, lining, seam or worn area through the assessment form or WhatsApp.</p></details>
+        <details><summary>Can every jacket colour be matched?</summary><p>Matching depends on the leather type, finish and existing colour. We discuss the likely result after examining or assessing photos of the jacket.</p></details>
+      </Reveal>
+      <Reveal as="section" className="service-row">
         <h2>Get a repair estimate</h2>
         <div>
           <p>Send a photo of the whole jacket and a close-up of each damaged area, or visit the workshop at 4733 Hardhyan Singh Road, Karol Bagh. We’ll discuss repair options and an estimate after assessing the jacket.</p>

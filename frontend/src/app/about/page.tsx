@@ -1,4 +1,5 @@
 import Link from "next/link";
+import PageBreadcrumbs from "@/components/PageBreadcrumbs";
 import Reveal from "@/components/Reveal";
 import { pageMetadata } from "@/lib/site";
 
@@ -11,6 +12,7 @@ export const metadata = pageMetadata(
 export default function AboutPage() {
   return (
     <div className="container section">
+      <PageBreadcrumbs title="About" path="/about" />
       <Reveal as="header" className="page-intro">
         <p className="eyebrow">The workshop</p>
         <h1 className="section-title">About Alteration Master</h1>

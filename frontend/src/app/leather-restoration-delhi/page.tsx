@@ -30,6 +30,18 @@ export default function RestorationPage() {
           </div>
         </div>
       </Reveal>
+      <Reveal as="section" className="service-row">
+        <h2>Restoration assessment process</h2>
+        <div>
+          <p>We assess the existing finish, colour, grain and depth of wear. Surface treatment may be suitable for scuffs or faded areas, while cracking or structural damage may need reinforcement or another repair.</p>
+          <p>For furniture, include photos of the full piece and every affected panel. We discuss the limitations and any required preparation before confirming an estimate.</p>
+        </div>
+      </Reveal>
+      <Reveal as="section" className="faq">
+        <h2>Leather restoration questions</h2>
+        <details><summary>Can colour restoration match the original shade?</summary><p>The final colour depends on the original leather, finish and amount of wear. We explain likely matching and finish differences during assessment.</p></details>
+        <details><summary>Do you restore every leather item?</summary><p>No. Suitability depends on the material and damage. We assess the item before recommending work and do not promise a result without inspection.</p></details>
+      </Reveal>
       <Reveal><Link className="button" href="/booking-form">Request a restoration assessment</Link></Reveal>
     </div>
   );

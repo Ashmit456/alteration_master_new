@@ -1,4 +1,5 @@
 import Link from "next/link";
+import PageBreadcrumbs from "@/components/PageBreadcrumbs";
 import Reveal from "@/components/Reveal";
 import { pageMetadata } from "@/lib/site";
 
@@ -11,6 +12,7 @@ export const metadata = pageMetadata(
 export default function ResourcesPage() {
   return (
     <div className="container section">
+      <PageBreadcrumbs title="Leather care" path="/resources" />
       <Reveal as="h1" className="section-title">Leather care resources</Reveal>
       <Reveal as="section" className="resource-block">
         <h2>Basic leather care</h2>

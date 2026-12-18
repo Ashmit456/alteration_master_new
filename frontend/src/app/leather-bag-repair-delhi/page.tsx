@@ -29,6 +29,22 @@ export default function BagRepairPage() {
         </div>
       </Reveal>
       <Reveal as="section" className="service-row">
+        <h2>How a bag assessment works</h2>
+        <div>
+          <ol className="detail-list">
+            <li>Send front, back and inside views with close-ups of the damage.</li>
+            <li>We check whether handles, straps, seams, lining or hardware also need attention.</li>
+            <li>You receive an explanation of the suitable repair approach and estimate before work starts.</li>
+          </ol>
+          <p>Structural repairs may require more than surface treatment if the surrounding leather or stitching is weakened.</p>
+        </div>
+      </Reveal>
+      <Reveal as="section" className="faq">
+        <h2>Bag repair questions</h2>
+        <details><summary>Can you assess designer or branded bags?</summary><p>We assess the leather and repair condition rather than brand claims. The initial photos help us determine whether an in-person assessment is useful.</p></details>
+        <details><summary>Should I send photos of the lining?</summary><p>Yes. A full bag photo plus close-ups of the lining, seams, handles or hardware gives a clearer picture of the likely repair.</p></details>
+      </Reveal>
+      <Reveal as="section" className="service-row">
         <h2>Visit the Karol Bagh workshop</h2>
         <div>
           <p>Bring your bag to Alteration Master at 4733 Hardhyan Singh Road, Reghar Pura, Karol Bagh, Delhi 110005.</p>

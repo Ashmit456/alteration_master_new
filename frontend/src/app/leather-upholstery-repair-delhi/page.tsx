@@ -30,6 +30,11 @@ export default function LeatherUpholsteryRepairPage() {
           </div>
         </div>
       </Reveal>
+      <Reveal as="section" className="faq">
+        <h2>Upholstery repair questions</h2>
+        <details><summary>What should I photograph?</summary><p>Send the whole piece, a close-up of each worn panel and views of any seams or edges that are damaged.</p></details>
+        <details><summary>Can you assess furniture that has not been brought to the workshop?</summary><p>Photos can help with an initial discussion. We confirm whether a physical assessment is needed after reviewing the item and location.</p></details>
+      </Reveal>
     </div>
   );
 }

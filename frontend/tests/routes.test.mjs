@@ -41,6 +41,8 @@ test("primary routes are served with crawlable content and sitemap", async (t) =
   const mainContent = (html) => html.match(/<main id="main-content">([\s\S]*?)<\/main>/)?.[1] ?? "";
   assert.match(mainContent(home), /<h1>Leather repair/);
   assert.ok(home.includes('class="testimonials-section"'), "testimonials have a dedicated homepage section");
+  assert.ok(home.includes("Leather repair across Delhi NCR"), "homepage explains Delhi NCR service coverage");
+  assert.ok(home.includes("Delhi NCR pickup and drop"), "homepage explains pickup and drop enquiries");
   assert.ok(home.includes('<meta property="og:image" content="https://www.alterationmaster.in/images/leather-jacket-and-bag-hero.webp"'), "homepage social image");
   assert.ok(home.includes('<meta name="twitter:card" content="summary_large_image"'), "large social card metadata");
   const jsonLd = home.match(/<script type="application\/ld\+json">([^<]+)<\/script>/);

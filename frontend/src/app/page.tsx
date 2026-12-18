@@ -118,6 +118,27 @@ export default function HomePage() {
         </Reveal>
       </section>
 
+      <section className="container section local-service-section">
+        <div className="section-heading">
+          <div>
+            <p className="eyebrow">Leather repair across Delhi NCR</p>
+            <h2 className="section-title">Visit the workshop or enquire from nearby</h2>
+          </div>
+        </div>
+        <Reveal as="div" className="local-service-grid">
+          <div>
+            <h3>Karol Bagh workshop</h3>
+            <p>Walk in for leather jacket, bag, custom jacket or upholstery restoration enquiries at our workshop in Reghar Pura, Karol Bagh, Central Delhi.</p>
+            <Link className="text-link" href="/contact">Visit or get directions <span aria-hidden="true">↗</span></Link>
+          </div>
+          <div>
+            <h3>Delhi NCR pickup and drop</h3>
+            <p>Customers in Delhi and nearby NCR locations can ask about pickup and drop arrangements before visiting or sending an item. Availability is confirmed based on location and the service required.</p>
+            <Link className="text-link" href="/booking-form">Ask about your item <span aria-hidden="true">↗</span></Link>
+          </div>
+        </Reveal>
+      </section>
+
       <section id="restoration-work" className="section work-section">
         <div className="container">
           <div className="section-heading">
